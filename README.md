@@ -19,24 +19,32 @@
 # **😁 Sobre mim:**
 ### 💢 Sou comunicativo, focado em resultados e torcedor fanático do Vasco da Gama
 ### 💻 Desenvolvedor Full Stack 
-### 🎓 Graduando em Engenharia da Computação
+### 🎓 Graduado em Engenharia da Computação
 ### 🌱 Atualmente explorando desenvolvimento frontend, aprendendo sobre VueJS e todo seu ecossistema
-### 🚀 Desenvolvi um software de gerenciamento de projetos Scrum/Kanban, obtendo o registro de software, atualmente sendo o tema do meu TCC
+### 🚀 Desenvolvi um software de gerenciamento de projetos Scrum/Kanban, obtendo o registro de software, sendo o tema do meu TCC
 ### ⭐ VueJS / Angular / Spring Framework 
 &nbsp;
 &nbsp;
 
 # **💻 Experiências**
 
-[<img align="left" height="94px" width="94px" alt="Virtuaria" style="margin-right:1rem;" src="https://media.licdn.com/dms/image/D4D0BAQHpAThMcIdvKg/company-logo_200_200/0/1688147499000?e=1726099200&v=beta&t=Aq_pzawkNxqr0tIMFmdaGT0pX9lxumyS8FC5b9lGCEo">](https://virtuaria.com.br)
+[<img align="left" height="94px" width="94px" alt="PortData tech" style="margin-right:1rem;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXzejiontM7aSqd7tPbJYo5ZSWqnJOvj1Msg&s">](https://www.portdata.tech/)
+
+**Full Stack Developer** \
+[**PortData Tech**](https://www.portdata.tech/) • Junior • Remoto \
+Período: `Jul 2024` - `Atualmente` \
+Área: `Jurídico`
+<br/>
+
+[<img align="left" height="94px" width="94px" alt="Virtuaria" style="margin-right:1rem;" src="https://teravirt.s3-accelerate.amazonaws.com/uploads/sites/107/2023/05/virtuaria-144256.png">](https://virtuaria.com.br)
 
 **Full Stack Developer** \
 [**MSV Virtuaria**](https://virtuaria.com.br) • Trainee • Remoto \
-Período: `Set 2021` - `Atualmente` \
+Período: `Set 2021` - `Jul 2024` \
 Área: `E-Commerce`
 <br/>
 
-[<img align="left" height="94px" width="94px" alt="TRE/SE" style="margin-right:1rem;" src="https://media.licdn.com/dms/image/C4E0BAQG7u_Ryoi3Zpw/company-logo_200_200/0/1634838932042/tribunal_regional_eleitoral_do_maranho_logo?e=1726099200&v=beta&t=3vy1C1P4TXISqzGAu8jikxuLLNg2GgukxRrKJkv2UXo"/>](https://www.tre-se.jus.br)
+[<img align="left" height="94px" width="94px" alt="TRE/SE" style="margin-right:1rem;" src="https://media.licdn.com/dms/image/v2/C4E0BAQG7u_Ryoi3Zpw/company-logo_200_200/company-logo_200_200/0/1634838932042/tribunal_regional_eleitoral_do_maranho_logo?e=2147483647&v=beta&t=iFg1n5Duxa_V_l12oBvoa-H2ze0XEibSodUhPZaxr0E"/>](https://www.tre-se.jus.br)
 
 **Full Stack Developer** \
 [**TRE/SE - Tribunal Regional Eleitoral de Sergipe**](https://www.tre-se.jus.br) • Intern • Presencial \
@@ -48,7 +56,7 @@ Período: `Jun 2022` - `Jan 2024` \
 
 # **📚 Formação acadêmica**
 
-[<img align="left" height="94px" width="94px" alt="UFS" style="margin-right:1rem;" src="https://media.licdn.com/dms/image/C4D0BAQH08iHOke9D6w/company-logo_200_200/0/1674584817167/universidade_federal_de_sergipe_logo?e=1726099200&v=beta&t=EG6tLnL6l1g6FkivRt7OMOoAglRrpbdfFoSBnW6H1W4"/>](https://ufs.br)
+[<img align="left" height="94px" width="94px" alt="UFS" style="margin-right:1rem;" src="https://codap.ufs.br/uploads/body_image/gist/146171/BRAS_O_UFS.jpg"/>](https://ufs.br)
 
 **Engenharia da Computação** \
 [**UFS**](https://ufs.br) • São Cristóvão, SE, Brasil \
@@ -56,7 +64,7 @@ Grau: `Bacharelado` \
 Período: `Jan 2019` - `Atualmente`
 <br/>
 
-[<img align="left" height="94px" width="94px" alt="IFS" style="margin-right:1rem;" src="https://media.licdn.com/dms/image/D4E0BAQEW1pUFDiXwyA/company-logo_200_200/0/1695899710112/ifs_instituto_federal_de_sergipe_logo?e=1726099200&v=beta&t=tDMvdfOE6fIOrNKTgvnagawx1qRVjVK2yLmqsa_SS_c"/>](http://ifs.edu.br)
+[<img align="left" height="94px" width="94px" alt="IFS" style="margin-right:1rem;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5rP7dCLZQoHoJvotNphHuSoFO5sdpJXCufw&s"/>](http://ifs.edu.br)
 
 **Técnico em Eletrônica** \
 [**IFS**](http://ifs.edu.br) • Aracaju, SE, Brasil \
@@ -112,7 +120,7 @@ Período: `Jan 2015` - `Jan 2018`
 
 # **🔗 Alguns projetos**
 
-[<img align="left" height="94px" width="94px" alt="Avasus" style="margin-right:1rem;" src="https://media.licdn.com/dms/image/D560BAQGqCHl2jDxV2w/company-logo_200_200/0/1667846835018/laishuol_logo?e=1726099200&v=beta&t=Pri-SC76gigfSrXU9U7q8OUIvYZ1C16KzWEN4DsnNfo"/>](https://avasus-theta.vercel.app)
+[<img align="left" height="94px" width="94px" alt="Avasus" style="margin-right:1rem;" src="https://avasus.ufrn.br/theme/avasus2/pix/logo-avasus-footer-v.png?new=1"/>](https://avasus-theta.vercel.app)
 
 [**Avasus**](https://avasus-theta.vercel.app) \
 **VueJs • Javascript • Vuetify • Scss • ChartJs** \
