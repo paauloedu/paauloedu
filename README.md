@@ -97,7 +97,7 @@ Período: `Jan 2015` - `Jan 2018`
 ### Frameworks e bibliotecas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,angular,vuetify,spring,tailwind,wordpress,jest" alt="Frameworks e bibliotecas" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,vue,angular,nextjs,nestjs,vuetify,spring,tailwind,jest,vitest" alt="Frameworks e bibliotecas" />
   <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://avatars.githubusercontent.com/u/10342521?s=200&v=4" alt="ChartJS"/>
   <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/axios/axios-plain.svg" alt="Axios" />
   <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-original.svg" alt="Eslint" />
@@ -108,11 +108,15 @@ Período: `Jan 2015` - `Jan 2018`
 ### Database/ORMs e Cloud Services
 
 <img src="https://skillicons.dev/icons?i=postgresql,mysql,prisma,firebase,aws,vercel,heroku" alt="Database and ORMs" />
+<img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flyway/flyway-original.svg" alt="Flyway"/>
+<img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server"/>
 
 ### Ferramentas
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket,npm,vscode,figma,nodejs,githubactions,docker" alt="Ferramentas" />
   <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira" />
+  <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" />
+  <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" alt="Claude Code" />
 <br/>
 </p>
 &nbsp;
