@@ -107,9 +107,11 @@ Período: `Jan 2015` - `Jan 2018`
 
 ### Database/ORMs e Cloud Services
 
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,prisma,firebase,aws,vercel,heroku" alt="Database and ORMs" />
-<img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flyway/flyway-original.svg" alt="Flyway"/>
-<img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server"/>
+<p>
+   <img src="https://skillicons.dev/icons?i=postgresql,mysql,prisma,firebase,aws,vercel,heroku" alt="Database and ORMs" />
+   <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flyway/flyway-original.svg" alt="Flyway"/>
+   <img style="background:#242938; border-radius: 10px; margin-left: 4px;" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server"/>
+</p>
 
 ### Ferramentas
 <p>
