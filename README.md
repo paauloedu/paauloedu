@@ -28,11 +28,19 @@
 
 # **💻 Experiências**
 
+[<img align="left" height="94px" width="94px" alt="PortData tech" style="margin-right:1rem;" src="https://scontent.cdninstagram.com/v/t51.82787-19/514223386_18097789804580011_5783996034164327911_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GBptph6rjIUM2EtAAOcFooa-4URQbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Ex-KyH4uvWkQ7kNvwEd23tL&_nc_oc=Adq3qMSwekl0lAp1yY8IfwrIGK6nUIfD-dP2C1TsyVADuB61qho5cJJ6Uyf3tANzFQhOkPTDuOiF19303DYwer3g&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=-lUJF-Keon-X25RUpxeRKg&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW-84jIRXkKXufxu4s22TdPi5RVXOhq_B86Dv4hiUEvcw&oe=6B20913E">](https://www.portdata.tech/)
+
+**Full Stack Developer** \
+[**EloGroup**](https://elogroup.com/) • Pleno • Remoto \
+Período: `Set 2025` - `Atualmente` \
+Área: `Consultoria Global`
+<br/>
+
 [<img align="left" height="94px" width="94px" alt="PortData tech" style="margin-right:1rem;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXzejiontM7aSqd7tPbJYo5ZSWqnJOvj1Msg&s">](https://www.portdata.tech/)
 
 **Full Stack Developer** \
-[**PortData Tech**](https://www.portdata.tech/) • Junior • Remoto \
-Período: `Jul 2024` - `Atualmente` \
+[**PortData Tech**](https://www.portdata.tech/) • Pleno • Remoto \
+Período: `Jul 2024` - `Set 2025` \
 Área: `Jurídico`
 <br/>
 
@@ -61,7 +69,7 @@ Período: `Jun 2022` - `Jan 2024` \
 **Engenharia da Computação** \
 [**UFS**](https://ufs.br) • São Cristóvão, SE, Brasil \
 Grau: `Bacharelado` \
-Período: `Jan 2019` - `Atualmente`
+Período: `Jan 2019` - `Dez 2024`
 <br/>
 
 [<img align="left" height="94px" width="94px" alt="IFS" style="margin-right:1rem;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5rP7dCLZQoHoJvotNphHuSoFO5sdpJXCufw&s"/>](http://ifs.edu.br)
