@@ -134,7 +134,7 @@ Período: `Jan 2015` - `Jan 2018`
 
 # **🔗 Alguns projetos**
 
-[<img align="left" height="94px" width="94px" alt="Avasus" style="margin-right:1rem;" src="https://avasus.ufrn.br/theme/image.php/avasus3/theme/1796775388/logo-avasus-topo"/>](https://avasus-theta.vercel.app)
+[<img align="left" min-height="74px" width="94px" alt="Avasus" style="margin-right:1rem;" src="https://avasus.ufrn.br/theme/image.php/avasus3/theme/1796775388/logo-avasus-topo"/>](https://avasus-theta.vercel.app)
 
 [**Avasus**](https://avasus-theta.vercel.app) \
 **VueJs • Javascript • Vuetify • Scss • ChartJs** \
